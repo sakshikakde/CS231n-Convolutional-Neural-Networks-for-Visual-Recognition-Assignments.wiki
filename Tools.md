@@ -10,8 +10,7 @@
 `! git config user.name "your name"`       
 `! git config user.email "youremail@xyz.com"`
 
-### 4. Add remote repo
-`! git remote add origin https://your_github_id:your_github_password@github.com/your_github_id/github_repo_name`
+### 4. Add remote repo `! git remote add origin https://your_github_id:your_github_password@github.com/your_github_id/github_repo_name`
 
 ### 5. Add files to git, commit, and push
 example:       
